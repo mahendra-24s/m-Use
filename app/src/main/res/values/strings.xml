@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">m-Use</string>
+
+    <!-- Navigation -->
+    <string name="nav_trackpad">Trackpad</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_tune">Tune</string>
+
+    <!-- Trackpad & Controls -->
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_ready">Ready to Pair</string>
+    <string name="status_bluetooth_off">Bluetooth Off</string>
+    <string name="status_permission_needed">Permissions Needed</string>
+    <string name="status_unsupported">HID Unavailable</string>
+    <string name="local_preview_hint">Local calibration active · Pair a device in Devices</string>
+    <string name="oled_sleep_hint">OLED Eco Sleep · Tap anywhere to wake</string>
+    <string name="btn_left_click">Left</string>
+    <string name="btn_middle_click">Mid</string>
+    <string name="btn_right_click">Right</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_forward">Forward</string>
+    <string name="chip_sniper">Sniper</string>
+    <string name="chip_drag_lock">Drag Lock</string>
+    <string name="scroll_rail_label">SCROLL</string>
+    <string name="gestures_guide_hint">1-finger tap: Click · 2-finger tap: Right · 2-finger drag: Scroll</string>
+
+    <!-- Devices Screen -->
+    <string name="devices_title">Bluetooth Hosts</string>
+    <string name="devices_subtitle">Acts as a native Bluetooth HID mouse — no desktop software required.</string>
+    <string name="action_make_discoverable">Make Discoverable</string>
+    <string name="action_enable_bluetooth">Enable Bluetooth</string>
+    <string name="action_grant_permissions">Grant Bluetooth Access</string>
+    <string name="action_refresh_hosts">Refresh</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="section_paired_hosts">Paired Computers &amp; Tablets</string>
+    <string name="empty_hosts_title">No Paired Hosts Yet</string>
+    <string name="empty_hosts_body">Tap Make Discoverable above, then select this phone in Bluetooth settings on your Windows PC, Mac, Linux laptop, or tablet.</string>
+    <string name="setup_guide_title">Zero-Driver Pairing</string>
+    <string name="setup_step_1">1. Tap Make Discoverable to advertise m-Use Mouse.</string>
+    <string name="setup_step_2">2. On your computer, open Bluetooth Settings and pair with this phone.</string>
+    <string name="setup_step_3">3. Tap your computer below to link immediately via native HID.</string>
+    <string name="hid_status_banner_unsupported">This device or emulator does not expose Bluetooth HID hardware. You can still test the precision pointer curve and OLED Eco surface locally.</string>
+
+    <!-- Tune Screen -->
+    <string name="tune_title">Precision &amp; Power</string>
+    <string name="tune_subtitle">Fine-tune tracking accuracy, radio duty cycle, and OLED power savings.</string>
+    <string name="section_power_profile">Power &amp; Polling Profile</string>
+    <string name="section_tracking">Pointer Precision</string>
+    <string name="section_ergonomics">Ergonomics &amp; Display</string>
+    <string name="label_sensitivity">Sensitivity (Virtual DPI)</string>
+    <string name="label_accel_curve">Acceleration Curve</string>
+    <string name="label_scroll_speed">Scroll Speed</string>
+    <string name="label_jitter_filter">Micro-Jitter Filter</string>
+    <string name="desc_jitter_filter">Smooths finger-lift wobble with sub-pixel residual tracking</string>
+    <string name="label_natural_scroll">Natural Scrolling</string>
+    <string name="desc_natural_scroll">Content moves in the same direction as your fingers</string>
+    <string name="label_tap_to_click">Tap-to-Click Gestures</string>
+    <string name="desc_tap_to_click">1-finger tap for left click, 2-finger tap for right click</string>
+    <string name="label_haptics">Tactile Haptics</string>
+    <string name="desc_haptics">Crisp micro-pulses on clicks, scroll detents, and drag lock</string>
+    <string name="label_left_handed">Left-Handed Layout</string>
+    <string name="desc_left_handed">Swaps primary click buttons and moves scroll rail to the left</string>
+    <string name="label_oled_dim">OLED Auto-Dim Sleep</string>
+    <string name="desc_oled_dim">Dims trackpad to true black while idle to minimize display power</string>
+    <string name="label_keep_screen_on">Keep Screen Awake When Linked</string>
+    <string name="desc_keep_screen_on">Prevents system sleep while actively connected to a host</string>
+    <string name="action_reset_defaults">Reset Defaults</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_pairing_illustration">Illustration of phone acting as a wireless Bluetooth trackpad linked to a laptop</string>
+    <string name="cd_host_device">Bluetooth host device</string>
+    <string name="cd_power_mode">Power profile indicator</string>
+    <string name="cd_back_button">Navigate back button</string>
+    <string name="cd_forward_button">Navigate forward button</string>
+</resources>
